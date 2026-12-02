@@ -1,0 +1,178 @@
+============================================================================================
+LABORATÓRIO DE MÍDIAS SOCIAIS E POLÍTICA EXTERNA (LAB-MSPE)
+RELATÓRIO PERIÓDICO: COLETA, ANÁLISE TEXTUAL, REDES, SURVEY E SÉRIES TEMPORAIS
+============================================================================================
+Data/Hora de Geração : 02/12/2026 16:09:52
+Modo de Execução     : DEMO
+Total de Publicações : 813
+Período Coberto      : 2025-07-01 20:00:00 até 2026-12-28 14:00:00
+
+1. DISTRIBUIÇÃO POR PLATAFORMA E EIXO TEMÁTICO
+--------------------------------------------------------------------------------------------
+Por Plataforma:
+  - X/Twitter           :   285 publicações (35.1%)
+  - Instagram           :   150 publicações (18.5%)
+  - Facebook            :   134 publicações (16.5%)
+  - Telegram            :   130 publicações (16.0%)
+  - WhatsApp            :   114 publicações (14.0%)
+
+Por Eixo Temático de Política Externa:
+  - BRICS_SulGlobal             :   224 publicações (27.6%)
+  - Mercosul_Comercio           :   205 publicações (25.2%)
+  - Multilateralismo_ONU_G20    :   203 publicações (25.0%)
+  - Clima_COP                   :   181 publicações (22.3%)
+
+2. ANÁLISE TEXTUAL, SENTIMENTO E MODELAGEM DE TÓPICOS
+--------------------------------------------------------------------------------------------
+Sentimento Médio Geral : -0.109 (escala de -1 a +1)
+Distribuição de Classes: {'Negativo': 393, 'Positivo': 304, 'Neutro': 116}
+
+Top 10 Termos Mais Frequentes:
+  brics (224), comércio (224), onu (203), politicaexterna (182), cop (181), diplomacia (172), reforça (153), exterior (142), críticas (116), tensão (116)
+
+Top Hashtags Monitoradas:
+  #brics (224), #onu (203), #politicaexterna (182), #cop (181), #geopolitica (116), #g20 (109), #itamaraty (109), #mercosul (105), #comercioexterior (105), #ue_mercosul (100)
+
+Tópicos Latentes (NMF / TF-IDF):
+  - Tópico 1: risco, risco comércio, tensão, tensão expansão, geopolitica, críticas
+  - Tópico 2: tratado ue_mercosul, tratado, ue_mercosul, ue_mercosul provoca, barreira, barreira protecionista
+  - Tópico 3: diplomacia, onu, segurança, segurança onu, frustração, conflito
+  - Tópico 4: trazem, recuo metas, trazem ameaça, recuo, divergências, metas amazonia
+
+3. ANÁLISE DE REDES (LIDERANÇAS, INSTITUIÇÕES E INFLUENCIADORES)
+--------------------------------------------------------------------------------------------
+Nós (Atores)  : 8
+Arestas       : 56
+Densidade     : 1.0
+Comunidades   : 1
+
+Ranking de Centralidade (PageRank / Intermediação / Grau Ponderado):
+  - @ItamaratyGovBr          | PageRank: 0.1365 | Betweenness: 0.0238 | Grau: 213
+  - @ComissaoCRE_Senado      | PageRank: 0.1290 | Betweenness: 0.0000 | Grau: 221
+  - @ChancelerOficial        | PageRank: 0.1274 | Betweenness: 0.0000 | Grau: 200
+  - @ObservatorioRI          | PageRank: 0.1271 | Betweenness: 0.0000 | Grau: 205
+  - @ThinkTankPE             | PageRank: 0.1252 | Betweenness: 0.0000 | Grau: 207
+  - @AnalistaGeopolitica     | PageRank: 0.1207 | Betweenness: 0.0833 | Grau: 184
+  - @LiderancaExecutiva      | PageRank: 0.1188 | Betweenness: 0.0000 | Grau: 197
+  - @MidiaInternacionalBR    | PageRank: 0.1153 | Betweenness: 0.0119 | Grau: 199
+
+4. ARTICULAÇÃO COM SURVEY E REGRESSÕES DE SÉRIES TEMPORAIS COM DEFASAGENS
+--------------------------------------------------------------------------------------------
+onda_mes  aprovacao_pe_pct  saliencia_temas_int_pct  confianca_diplomacia_pct  n_entrevistados  volume_digital  engajamento_total  sentimento_digital_medio
+ 2025-07             50.00                    32.00                     54.00             1500              48               2024                  0.187500
+ 2025-08             50.71                    35.58                     56.18             1500              48               2159                 -0.020833
+ 2025-09             50.22                    38.73                     55.20             1510              46               1356                 -0.043478
+ 2025-10             49.26                    38.42                     53.78             1480              43               3043                 -0.488372
+ 2025-11             43.13                    38.00                     49.20             1514              81               5363                  0.172840
+ 2025-12             46.75                    49.07                     53.71             1510              57               2243                 -0.070175
+ 2026-01             48.41                    46.48                     52.96             1526              57               2828                 -0.192982
+ 2026-02             46.39                    44.77                     50.31             1526              53               2629                 -0.113208
+ 2026-03             47.74                    44.68                     54.39             1502              50               2359                  0.160000
+ 2026-04             49.54                    43.82                     55.53             1514              37               1611                 -0.027027
+ 2026-05             48.93                    40.79                     53.92             1520              26               1029                 -0.346154
+ 2026-06             43.01                    34.86                     51.88             1546              56               3086                 -0.214286
+ 2026-07             42.60                    37.04                     50.59             1486              40               3528                 -0.125000
+ 2026-08             45.97                    38.36                     53.28             1529              46               2474                 -0.173913
+ 2026-09             45.86                    38.74                     50.96             1486              25               1689                 -0.440000
+ 2026-10             41.68                    36.27                     49.25             1501              38               1718                 -0.342105
+ 2026-11             40.83                    35.46                     49.07             1515              30               1674                 -0.033333
+ 2026-12             43.17                    37.30                     50.78             1544              32               1551                 -0.468750
+
+4.1 Correlações Contemporâneas:
+{
+  "pearson_volume_vs_saliencia": {
+    "r": 0.199,
+    "p_valor": 0.4291
+  },
+  "spearman_sentimento_vs_aprovacao": {
+    "rho": 0.267,
+    "p_valor": 0.2836
+  }
+}
+
+4.2 Correlação Cruzada por Defasagem (k > 0: Debate Digital antecede Survey):
+  - volume_para_saliencia: k=-2: r=+0.060 (p=0.825) | k=-1: r=+0.150 (p=0.565) | k=+0: r=+0.199 (p=0.429) | k=+1: r=+0.775 (p=0.000) | k=+2: r=+0.632 (p=0.009) | k=+3: r=+0.406 (p=0.134)
+  - sentimento_para_aprovacao: k=-2: r=+0.401 (p=0.124) | k=-1: r=+0.118 (p=0.652) | k=+0: r=+0.171 (p=0.498) | k=+1: r=+0.783 (p=0.000) | k=+2: r=+0.585 (p=0.017) | k=+3: r=-0.006 (p=0.984)
+
+4.3 Modelos ADL (Autoregressive Distributed Lag) e Teste F de Granger:
+
+  [H1a: Volume Digital (t-1) -> Saliência Internacional no Survey (t)]
+    Equação       : saliencia_temas_int_pct_t ~ saliencia_temas_int_pct_(t-1) + volume_digital_lag1
+    Ajuste        : n=17 | R²=0.8894 (AR1=0.4432, Ganho=+0.4462) | R²_aj=0.8736 | DW=2.226
+    Teste Granger : F=56.490 | p-valor=0.0000
+    Interpretação : REJEITA H0 (p=0.0000 < 0.05): evidência estatística de que 'volume_digital' antecede 'saliencia_temas_int_pct'.
+    Coeficientes Estimados (MQO):
+      - constante                      | beta=+10.1796 | EP= 3.3357 | t=+3.052 | p=0.0086 (***)
+      - saliencia_temas_int_pct_lag1   | beta= +0.5017 | EP= 0.0830 | t=+6.047 | p=0.0000 (***)
+      - volume_digital_lag1            | beta= +0.2147 | EP= 0.0286 | t=+7.516 | p=0.0000 (***)
+
+  [H1b: Volume Digital (t-1, t-2) -> Saliência Internacional no Survey (t)]
+    Equação       : saliencia_temas_int_pct_t ~ saliencia_temas_int_pct_(t-1) + volume_digital_lag1 + volume_digital_lag2
+    Ajuste        : n=16 | R²=0.9027 (AR1=0.4031, Ganho=+0.4996) | R²_aj=0.8784 | DW=1.866
+    Teste Granger : F=30.811 | p-valor=0.0000
+    Interpretação : REJEITA H0 (p=0.0000 < 0.05): evidência estatística de que 'volume_digital' antecede 'saliencia_temas_int_pct'.
+    Coeficientes Estimados (MQO):
+      - constante                      | beta=+14.5321 | EP= 4.2340 | t=+3.432 | p=0.0050 (***)
+      - saliencia_temas_int_pct_lag1   | beta= +0.3201 | EP= 0.1388 | t=+2.306 | p=0.0398 (**)
+      - volume_digital_lag1            | beta= +0.2117 | EP= 0.0284 | t=+7.448 | p=0.0000 (***)
+      - volume_digital_lag2            | beta= +0.0664 | EP= 0.0459 | t=+1.446 | p=0.1738 (ns)
+
+  [H2a: Sentimento Digital (t-1) -> Aprovação da Política Externa (t)]
+    Equação       : aprovacao_pe_pct_t ~ aprovacao_pe_pct_(t-1) + sentimento_digital_medio_lag1
+    Ajuste        : n=17 | R²=0.8992 (AR1=0.3593, Ganho=+0.5399) | R²_aj=0.8848 | DW=2.086
+    Teste Granger : F=75.026 | p-valor=0.0000
+    Interpretação : REJEITA H0 (p=0.0000 < 0.05): evidência estatística de que 'sentimento_digital_medio' antecede 'aprovacao_pe_pct'.
+    Coeficientes Estimados (MQO):
+      - constante                      | beta=+22.8931 | EP= 3.9471 | t=+5.800 | p=0.0000 (***)
+      - aprovacao_pe_pct_lag1          | beta= +0.5306 | EP= 0.0843 | t=+6.297 | p=0.0000 (***)
+      - sentimento_digital_medio_lag1  | beta=+11.6984 | EP= 1.3506 | t=+8.662 | p=0.0000 (***)
+
+  [Teste Reverso: Saliência no Survey (t-1) -> Volume Digital (t)]
+    Equação       : volume_digital_t ~ volume_digital_(t-1) + saliencia_temas_int_pct_lag1
+    Ajuste        : n=17 | R²=0.1015 (AR1=0.0918, Ganho=+0.0097) | R²_aj=-0.0269 | DW=2.091
+    Teste Granger : F=0.150 | p-valor=0.7040
+    Interpretação : NÃO REJEITA H0 (p=0.7040 >= 0.05): sem evidência robusta de precedência temporal.
+    Coeficientes Estimados (MQO):
+      - constante                      | beta=+19.6862 | EP=30.9431 | t=+0.636 | p=0.5349 (ns)
+      - volume_digital_lag1            | beta= +0.2938 | EP= 0.2650 | t=+1.109 | p=0.2862 (ns)
+      - saliencia_temas_int_pct_lag1   | beta= +0.2984 | EP= 0.7696 | t=+0.388 | p=0.7040 (ns)
+
+  [Teste Reverso: Aprovação no Survey (t-1) -> Sentimento Digital (t)]
+    Equação       : sentimento_digital_medio_t ~ sentimento_digital_medio_(t-1) + aprovacao_pe_pct_lag1
+    Ajuste        : n=17 | R²=0.0160 (AR1=0.0012, Ganho=+0.0148) | R²_aj=-0.1246 | DW=2.099
+    Teste Granger : F=0.210 | p-valor=0.6541
+    Interpretação : NÃO REJEITA H0 (p=0.6541 >= 0.05): sem evidência robusta de precedência temporal.
+    Coeficientes Estimados (MQO):
+      - constante                      | beta= -0.5214 | EP= 0.7754 | t=-0.672 | p=0.5123 (ns)
+      - sentimento_digital_medio_lag1  | beta= -0.0454 | EP= 0.2653 | t=-0.171 | p=0.8665 (ns)
+      - aprovacao_pe_pct_lag1          | beta= +0.0076 | EP= 0.0166 | t=+0.458 | p=0.6538 (ns)
+
+4.4 Checagem de Robustez em Primeiras Diferenças (Delta Y_t ~ Delta X_{t-1}):
+  - Delta_saliencia_temas_int_pct_t ~ Delta_volume_digital_(t-1): beta=+0.1591 (p=0.0016, ***) | R²=0.5204 | DW=1.944
+  - Delta_aprovacao_pe_pct_t ~ Delta_sentimento_digital_medio_(t-1): beta=+8.1880 (p=0.0004, ***) | R²=0.6004 | DW=2.221
+
+5. INFRAESTRUTURA DE DADOS (CACHE LOCAL, NUVEM E REPOSITÓRIO GITHUB)
+--------------------------------------------------------------------------------------------
+  - cache_parquet         : /content/lab_midias_pe_output/cache_local/base_midias_pe_20261202_160942.parquet
+  - cache_sqlite          : /content/lab_midias_pe_output/cache_local/lab_midias_pe.sqlite
+  - csv_anonimizado       : /content/lab_midias_pe_output/cache_local/base_midias_pe_anon_20261202_160942.csv
+
+6. GRÁFICOS GERADOS (PRETO E BRANCO - 300 DPI)
+--------------------------------------------------------------------------------------------
+  - /content/lab_midias_pe_output/graficos_pb/fig1_evolucao_temporal_pb.png
+  - /content/lab_midias_pe_output/graficos_pb/fig2_temas_sentimento_pb.png
+  - /content/lab_midias_pe_output/graficos_pb/fig3_rede_interacoes_pb.png
+  - /content/lab_midias_pe_output/graficos_pb/fig4_digital_vs_survey_pb.png
+  - /content/lab_midias_pe_output/graficos_pb/fig5_defasagens_granger_pb.png
+
+7. LOG COMPLETO DE ATIVIDADES EXERCIDAS E MONITORADAS
+--------------------------------------------------------------------------------------------
+[2026-12-02 16:09:41] [Sistema             ] [INICIO] Iniciando Lab-MSPE em modo 'demo'.
+[2026-12-02 16:09:42] [Coleta:Demo         ] [OK   ] Base sintética gerada: 813 publicações em 18 ondas mensais.
+[2026-12-02 16:09:42] [Analise:Textual     ] [OK   ] Sentimento, TF-IDF e 4 tópicos NMF calculados.
+[2026-12-02 16:09:42] [Analise:Redes       ] [OK   ] Grafo: 8 nós, 56 arestas, densidade 1.0.
+[2026-12-02 16:09:42] [Survey              ] [OK   ] Base de survey longitudinal (18 ondas) salva em lab_midias_pe_output/survey_politica_externa.csv.
+[2026-12-02 16:09:42] [Survey:SeriesTemp   ] [OK   ] Articulação e regressões com defasagens concluídas (18 ondas).
+[2026-12-02 16:09:42] [Armazenamento:Local ] [OK   ] Cache SQLite e artefatos salvos em lab_midias_pe_output/cache_local.
+[2026-12-02 16:09:52] [Graficos:PB         ] [OK   ] 5 gráficos em preto e branco gerados em lab_midias_pe_output/graficos_pb.
+============================================================================================
